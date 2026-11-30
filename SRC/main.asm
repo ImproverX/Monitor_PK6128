@@ -7,16 +7,16 @@ START:	DI
 	MVI  A, 033h	; ОЗУ: Банк 0, Банк 2
 	OUT     00Eh	; режим ОЗУ
 	LXI SP,	08000h
-	LXI  H, L_PAK
-	LXI  D, L_MON
+	LXI  B, L_PAK	; откуда
+	LXI  D, L_MON	; куда
 	CALL	UNPACK	; распаковка
 	JMP	L_MON
 ;
 	.db "-= (c) Ларин "
 	.db "Юрий aka IMPROVER"
-	.db " =- 25/11/2026 "
+	.db " =- 27/11/2026 "
 ;
 UNPACK:
-	#include lzo28_f.asm
+	#include lzo28_s.asm
 L_PAK:	.end
 	
