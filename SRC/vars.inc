@@ -7,8 +7,8 @@ RxSTAV:	.EQU	0FE95h	; =RxSTA
 RUNCV:	.EQU	0FE98h	; =RUNC
 INITV:	.EQU	MBIOSV	; =L_BIOS
 MARKV:	.EQU	0FDA0h	; =MARK
-ITx10V:	.EQU	0FF1Fh	; =ITx10
-OTx10V:	.EQU	0FF52h	; =OTx10
+ITx10V:	.EQU	0FEF2h	; =ITx10
+OTx10V:	.EQU	0FF3Ch	; =OTx10
 ;
 #define VektLen	417	; размер модуля векторов 1, для ПП переноса
 #define Vekt2Ln	(TABV2L-VEKT2L+1)/2	; размер модуля векторов 2, для ПП переноса
