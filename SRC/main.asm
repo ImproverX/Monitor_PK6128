@@ -14,7 +14,7 @@ START:	DI
 ;
 	.db "-= (c) Ларин "
 	.db "Юрий aka IMPROVER"
-	.db " =- 27/11/2026 "
+	.db " =- 03/12/2026 "
 ;
 UNPACK:
 	#include lzo28_s.asm
